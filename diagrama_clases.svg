@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650">
+<defs><style>.t{font:bold 22px Arial;fill:#172033}.h{font:bold 16px Arial;fill:white}.b{font:14px Arial;fill:#172033}.head{fill:#315b86}.box{fill:#f3f7fb;stroke:#315b86;stroke-width:2;rx:12}.line{stroke:#34495e;stroke-width:2;fill:none}.dash{stroke-dasharray:7 5}</style></defs>
+<text class="t" x="560" y="38" text-anchor="middle">Diagrama de clases — Patrón Proxy</text>
+<rect class="box" x="70" y="125" width="270" height="155"/><rect class="head" x="70" y="125" width="270" height="38"/>
+<text class="h" x="205" y="150" text-anchor="middle">RecursoDocumento</text><text class="b" x="90" y="195">+ mostrarContenido(): void</text><text class="b" x="90" y="240">Sujeto (interfaz)</text>
+<rect class="box" x="425" y="95" width="300" height="230"/><rect class="head" x="425" y="95" width="300" height="38"/>
+<text class="h" x="575" y="120" text-anchor="middle">ProxyDocumento</text>
+<text class="b" x="445" y="165">- nombre: String</text><text class="b" x="445" y="190">- usuario: String</text><text class="b" x="445" y="215">- tienePermiso: boolean</text><text class="b" x="445" y="240">- documentoReal: DocumentoReal</text><path class="line" d="M445 255 H705"/>
+<text class="b" x="445" y="285">+ mostrarContenido(): void</text>
+<rect class="box" x="800" y="125" width="270" height="155"/><rect class="head" x="800" y="125" width="270" height="38"/>
+<text class="h" x="935" y="150" text-anchor="middle">DocumentoReal</text><text class="b" x="820" y="195">- nombre: String</text><text class="b" x="820" y="225">+ mostrarContenido(): void</text>
+<rect class="box" x="425" y="425" width="300" height="130"/><rect class="head" x="425" y="425" width="300" height="38"/>
+<text class="h" x="575" y="450" text-anchor="middle">ClienteDocumentos</text><text class="b" x="445" y="495">+ main(args): void</text><text class="b" x="445" y="525">Depende de la interfaz</text>
+<path class="line" d="M340 195 H425"/><text class="b" x="345" y="180">implementa</text>
+<path class="line" d="M725 195 H800"/><text class="b" x="730" y="180">implementa</text>
+<path class="line dash" d="M575 325 V425"/><text class="b" x="590" y="380">usa</text>
+<path class="line" d="M725 210 H760 V360 H935 V280"/><text class="b" x="785" y="345">crea y delega</text>
+<text class="b" x="560" y="610" text-anchor="middle">Proxy y recurso real comparten interfaz; el proxy controla permisos y carga diferida.</text>
+</svg>

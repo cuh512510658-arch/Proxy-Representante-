@@ -1,0 +1,18 @@
+=== Solicitud permitida: primera lectura ===
+Usuario 'Ana' solicita abrir: Manual-Confidencial.pdf
+Acceso autorizado.
+Cargando documento pesado desde almacenamiento: Manual-Confidencial.pdf
+Contenido del documento 'Manual-Confidencial.pdf':
+Este archivo contiene información confidencial del proyecto.
+
+=== Solicitud permitida: segunda lectura ===
+Usuario 'Ana' solicita abrir: Manual-Confidencial.pdf
+Acceso autorizado.
+Reutilizando el documento que ya estaba cargado: Manual-Confidencial.pdf
+Contenido del documento 'Manual-Confidencial.pdf':
+Este archivo contiene información confidencial del proyecto.
+
+=== Solicitud denegada ===
+Usuario 'Luis' solicita abrir: Manual-Confidencial.pdf
+ACCESO DENEGADO: el usuario no tiene permiso para consultar este documento.
+

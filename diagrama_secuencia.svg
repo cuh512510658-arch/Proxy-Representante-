@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760">
+<defs><style>.t{font:bold 22px Arial;fill:#172033}.h{font:bold 15px Arial;fill:white}.m{font:14px Arial;fill:#172033}.head{fill:#315b86;rx:8}.life{stroke:#8796a7;stroke-width:2;stroke-dasharray:6 5}.msg{stroke:#315b86;stroke-width:2;fill:none}.ret{stroke:#68798b;stroke-width:1.8;stroke-dasharray:5 4;fill:none}</style></defs>
+<text class="t" x="580" y="38" text-anchor="middle">Diagrama de secuencia — Acceso al documento</text>
+<rect class="head" x="45" y="75" width="150" height="42"/><text class="h" x="120" y="101" text-anchor="middle">Cliente</text>
+<rect class="head" x="300" y="75" width="180" height="42"/><text class="h" x="390" y="101" text-anchor="middle">ProxyDocumento</text>
+<rect class="head" x="650" y="75" width="190" height="42"/><text class="h" x="745" y="101" text-anchor="middle">DocumentoReal</text>
+<rect class="head" x="950" y="75" width="170" height="42"/><text class="h" x="1035" y="101" text-anchor="middle">Almacenamiento</text>
+<path class="life" d="M120 117 V700 M390 117 V700 M745 117 V700 M1035 117 V700"/>
+<path class="msg" d="M120 160 H390"/><text class="m" x="255" y="150" text-anchor="middle">mostrarContenido() — Ana</text>
+<path class="msg" d="M390 205 H390"/><text class="m" x="405" y="198">verificar permiso: autorizado</text>
+<path class="msg" d="M390 255 H745"/><text class="m" x="565" y="245" text-anchor="middle">crear DocumentoReal (primera vez)</text>
+<path class="msg" d="M745 300 H1035"/><text class="m" x="890" y="290" text-anchor="middle">cargar documento</text>
+<path class="ret" d="M1035 340 H745"/><text class="m" x="890" y="330" text-anchor="middle">datos del archivo</text>
+<path class="msg" d="M390 390 H745"/><text class="m" x="565" y="380" text-anchor="middle">mostrarContenido()</text>
+<path class="ret" d="M745 430 H390"/><text class="m" x="565" y="420" text-anchor="middle">contenido mostrado</text>
+<path class="msg" d="M120 485 H390"/><text class="m" x="255" y="475" text-anchor="middle">segunda lectura — Ana</text>
+<text class="m" x="405" y="520">permiso autorizado; reutiliza instancia</text>
+<path class="msg" d="M390 550 H745"/><text class="m" x="565" y="540" text-anchor="middle">mostrarContenido() sin nueva carga</text>
+<path class="msg" d="M120 610 H390"/><text class="m" x="255" y="600" text-anchor="middle">solicitud — Luis</text>
+<text class="m" x="405" y="650">permiso denegado; no crea ni delega</text>
+<text class="m" x="580" y="720" text-anchor="middle">La validación ocurre antes de acceder al recurso real.</text>
+</svg>
